@@ -16,7 +16,6 @@ A genetic algorithm learns when to jump in a deterministic side-scrolling obstac
 - `dino_evolution/run_evolution.py` — Training entry point.
 - `dino_evolution/visualize_agent.py` — Playback of a trained agent.
 - `fitness_plot.png` — Recorded change in fitness.
-- `PRJ3_REPORT.pdf` — Technical report.
 
 ## Run or reproduce
 
